@@ -5,14 +5,15 @@
 正式站点：
 
 - 产品页：<https://breakmiao.github.io/en/>
-- 隐私声明：<https://breakmiao.github.io/en/privacy/>
-- 用户协议：<https://breakmiao.github.io/en/terms/>
+- 隐私声明统一入口：<https://breakmiao.github.io/privacy/>
+- 用户协议统一入口：<https://breakmiao.github.io/terms/>
 
 站点使用纯静态 HTML 与 CSS，由 GitHub Pages 从 `main` 分支根目录直接发布。
 
 ## 页面结构
 
 - `/`：按浏览器语言进入对应版本，无法识别时使用英文。
+- `/privacy/`、`/terms/`：语言中立的法律文档入口；支持 `?lang=zh-Hans`、`?lang=zh-Hant`、`?lang=en`，没有参数时按浏览器语言检测。
 - `/zh-Hans/`、`/zh-Hant/`、`/en/`：产品页。
 - `/{language}/privacy/`：隐私声明。
 - `/{language}/terms/`：用户协议。
