@@ -365,14 +365,12 @@ img {
   gap: 12px 20px;
 }
 
-.footer-links a,
-.footer-link {
+.footer-links a {
   color: var(--text-muted);
   text-decoration: none;
 }
 
-.footer-links a:hover,
-.footer-link:hover {
+.footer-links a:hover {
   color: var(--accent-strong);
 }
 

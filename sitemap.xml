@@ -81,4 +81,28 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://breakmiao.github.io/zh-Hant/terms/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://breakmiao.github.io/en/terms/"/>
   </url>
+  <url>
+    <loc>https://breakmiao.github.io/zh-Hans/support/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://breakmiao.github.io/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://breakmiao.github.io/zh-Hans/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://breakmiao.github.io/zh-Hant/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://breakmiao.github.io/en/support/"/>
+  </url>
+  <url>
+    <loc>https://breakmiao.github.io/zh-Hant/support/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://breakmiao.github.io/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://breakmiao.github.io/zh-Hans/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://breakmiao.github.io/zh-Hant/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://breakmiao.github.io/en/support/"/>
+  </url>
+  <url>
+    <loc>https://breakmiao.github.io/en/support/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://breakmiao.github.io/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://breakmiao.github.io/zh-Hans/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://breakmiao.github.io/zh-Hant/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://breakmiao.github.io/en/support/"/>
+  </url>
 </urlset>

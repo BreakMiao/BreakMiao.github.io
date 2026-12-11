@@ -16,7 +16,7 @@
   }
 
   var documentName = document.documentElement.dataset.legalDocument;
-  if (documentName !== "privacy" && documentName !== "terms") {
+  if (documentName !== "privacy" && documentName !== "terms" && documentName !== "support") {
     return;
   }
 

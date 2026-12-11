@@ -14,9 +14,11 @@
 
 - `/`：按浏览器语言进入对应版本，无法识别时使用英文。
 - `/privacy/`、`/terms/`：语言中立的法律文档入口；支持 `?lang=zh-Hans`、`?lang=zh-Hant`、`?lang=en`，没有参数时按浏览器语言检测。
+- `/support/`：语言中立的支持页入口，语言检测规则与法律文档入口一致。
 - `/zh-Hans/`、`/zh-Hant/`、`/en/`：产品页。
 - `/{language}/privacy/`：隐私声明。
 - `/{language}/terms/`：用户协议。
+- `/{language}/support/`：支持页，提供联系邮箱。
 
 英文法律文本为控制版本。站点不加载外部字体、分析脚本或 Cookie。
 
